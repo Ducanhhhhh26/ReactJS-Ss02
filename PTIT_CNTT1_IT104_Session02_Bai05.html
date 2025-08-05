@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       let phoneBooks = [];
+
+function addContact() {
+    let name = prompt("Nhập tên liên hệ:");
+    let phone = prompt("Nhập số điện thoại liên hệ:");
+    let email = prompt("Nhập email liên hệ:");
+
+  
+
+    let contact = { name, phone, email };
+    phoneBooks.push(contact);
+    return "Liên hệ đã được thêm thành công";
+}
+function displayContacts() {
+    if (phoneBooks.length === 0) {
+        return "Không có liên hệ nào";
+    }else {
+         array.forEach(contact => {
+            console.log(`Tên: ${contact.name}, Số điện thoại: ${contact.phone}, Email: ${contact.email}`);
+         });
+    }
+}
+console.log(addContact()); 
+console.log(displayContacts());
+console.log(addContact()); 
+console.log(displayContacts());
+    </script>
+    
+</body>
+</html>

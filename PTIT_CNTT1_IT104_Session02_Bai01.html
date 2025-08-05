@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       function sumArray(arr){
+    if (Array.isArray(arr) && arr.length >0){
+        let sum = 0;
+        for (let i = 0; i < arr.length; i++) {
+            if(arr[i]%2 === 0) {
+                sum += arr[i];
+            }
+        }
+        return sum; 
+    }
+    return 0;
+}
+            
+        
+        // Ví dụ sử dụng:
+        console.log(sumArray([1, 2, 3, 4, 5])); // 6
+        console.log(sumArray([10, 20, 30])); // 60
+
+    </script>
+</body>
+</html>

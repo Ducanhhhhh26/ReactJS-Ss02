@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function typeConsole(message){
+            if (message === 'log') {
+                console.log('Đây là log');
+            } else if (message === 'error') {
+                console.error('Đây là lỗi');
+            } else if (message === 'warn') {
+                console.warn('Đây là cảnh báo');
+            }
+        }
+        console.log(typeConsole('log')); // Đây là log
+        console.log(typeConsole('error')); // Đây là lỗi    
+        console.log(typeConsole('warn')); // Đây là cảnh báo
+
+    </script>
+</body>
+</html>

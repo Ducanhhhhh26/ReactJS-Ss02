@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let contact = {
+        name: "Duc Anh",
+        age: 20,
+        location: {
+            city: "Hanoi",
+            country: "Vietnam"
+        },
+        contactInfo: {
+            email: "ducanhcualo2403@gmail.com",
+            phone: "0393189244"
+        },
+        job: {
+            title: "CEO",
+            company: "Tech Company",    
+        }
+    }
+    function displayContacts(contact) {
+        if (!contact) return 'unknown';
+        let contactDetails = `Tên: ${contact.name}\nTuổi: ${contact.age}\nĐịa chỉ: ${contact.location.city}, ${contact.location.country}\nEmail: ${contact.contactInfo.email}\nSố điện thoại: ${contact.contactInfo.phone}\nChức vụ: ${contact.job.title} tại ${contact.job.company}`;
+        return contactDetails;
+    }
+    console.log(displayContacts(contact));
+    console.log(displayContacts()); // Trường hợp không có contact
+    </script>
+</body>
+</html>

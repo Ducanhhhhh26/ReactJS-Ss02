@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function checkElementInArray(arr, element) {
+            if (!Array.isArray(arr)) {
+                console.log("Mảng không hợp lệ!");
+                return false;
+            }
+            return arr.includes(element);
+        }
+        console.log(checkElementInArray([1, 2, 3, 4], 3)); 
+        console.log(checkElementInArray([1, 2, 3, 4], 5));
+    </script>
+</body>
+</html>
